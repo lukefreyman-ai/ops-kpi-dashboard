@@ -1,0 +1,130 @@
+complaint_type,borough,breaches,cum_pct_of_breaches
+Dirty Condition,BROOKLYN,17043,9.1
+Snow or Ice,BROOKLYN,12473,15.8
+Dirty Condition,QUEENS,11015,21.6
+Snow or Ice,QUEENS,9292,26.6
+Dirty Condition,MANHATTAN,8273,31.0
+Dirty Condition,BRONX,7899,35.2
+Vendor Enforcement,MANHATTAN,7827,39.4
+Illegal Dumping,BROOKLYN,6541,42.9
+Derelict Vehicles,BROOKLYN,6522,46.4
+Derelict Vehicles,QUEENS,6276,49.7
+Missed Collection,BROOKLYN,4414,52.1
+Snow or Ice,STATEN ISLAND,4393,54.4
+Residential Disposal Complaint,BROOKLYN,4157,56.7
+Illegal Dumping,QUEENS,4152,58.9
+Obstruction,QUEENS,3922,61.0
+Obstruction,BROOKLYN,3880,63.0
+Graffiti,BROOKLYN,3440,64.9
+Missed Collection,QUEENS,3423,66.7
+Derelict Vehicles,BRONX,3365,68.5
+Snow or Ice,BRONX,3171,70.2
+Illegal Dumping,BRONX,3108,71.9
+Dirty Condition,STATEN ISLAND,2791,73.3
+Missed Collection,STATEN ISLAND,2471,74.7
+Snow or Ice,MANHATTAN,2296,75.9
+Vendor Enforcement,BROOKLYN,2137,77.0
+Vendor Enforcement,QUEENS,1923,78.1
+Obstruction,MANHATTAN,1895,79.1
+Street Sweeping Complaint,BROOKLYN,1780,80.0
+Residential Disposal Complaint,QUEENS,1701,80.9
+Graffiti,MANHATTAN,1679,81.8
+Missed Collection,BRONX,1623,82.7
+Dead Animal,BROOKLYN,1595,83.5
+Illegal Dumping,MANHATTAN,1567,84.4
+Residential Disposal Complaint,MANHATTAN,1460,85.2
+Vendor Enforcement,BRONX,1321,85.9
+Obstruction,STATEN ISLAND,1287,86.6
+Obstruction,BRONX,1261,87.2
+Dead Animal,QUEENS,1214,87.9
+Illegal Posting,QUEENS,1162,88.5
+Graffiti,QUEENS,1153,89.1
+Missed Collection,MANHATTAN,1138,89.7
+Derelict Vehicles,MANHATTAN,1028,90.3
+Derelict Vehicles,STATEN ISLAND,1022,90.8
+Illegal Dumping,STATEN ISLAND,1021,91.4
+Residential Disposal Complaint,BRONX,863,91.8
+Dead Animal,STATEN ISLAND,742,92.2
+Illegal Posting,STATEN ISLAND,730,92.6
+Street Sweeping Complaint,BRONX,680,93.0
+Dead Animal,BRONX,630,93.3
+Litter Basket Request,BROOKLYN,628,93.6
+Residential Disposal Complaint,STATEN ISLAND,609,94.0
+Lot Condition,BROOKLYN,587,94.3
+Graffiti,BRONX,574,94.6
+Street Sweeping Complaint,QUEENS,555,94.9
+Illegal Posting,BROOKLYN,537,95.2
+Sanitation Worker or Vehicle Complaint,BROOKLYN,492,95.4
+Abandoned Bike,BROOKLYN,484,95.7
+Lot Condition,QUEENS,456,95.9
+Sanitation Worker or Vehicle Complaint,QUEENS,447,96.2
+Litter Basket Request,MANHATTAN,437,96.4
+Street Sweeping Complaint,MANHATTAN,366,96.6
+Illegal Posting,MANHATTAN,348,96.8
+Dead Animal,MANHATTAN,345,97.0
+Dumpster Complaint,BROOKLYN,330,97.1
+Commercial Disposal Complaint,BROOKLYN,307,97.3
+Litter Basket Request,QUEENS,272,97.5
+Commercial Disposal Complaint,MANHATTAN,270,97.6
+Litter Basket Complaint,BROOKLYN,268,97.7
+Dumpster Complaint,QUEENS,254,97.9
+Graffiti,STATEN ISLAND,248,98.0
+Abandoned Bike,MANHATTAN,243,98.1
+Litter Basket Request,BRONX,222,98.3
+Commercial Disposal Complaint,QUEENS,221,98.4
+Lot Condition,BRONX,220,98.5
+Illegal Posting,BRONX,204,98.6
+Sanitation Worker or Vehicle Complaint,BRONX,202,98.7
+Highway Condition,QUEENS,201,98.8
+Lot Condition,STATEN ISLAND,183,98.9
+Litter Basket Complaint,MANHATTAN,181,99.0
+Dumpster Complaint,MANHATTAN,170,99.1
+Sanitation Worker or Vehicle Complaint,STATEN ISLAND,165,99.2
+Lot Condition,MANHATTAN,161,99.3
+Sanitation Worker or Vehicle Complaint,MANHATTAN,152,99.4
+Abandoned Bike,QUEENS,140,99.4
+Litter Basket Complaint,QUEENS,135,99.5
+Derelict Vehicles,(unspecified),103,99.6
+Highway Condition,STATEN ISLAND,91,99.6
+Dumpster Complaint,BRONX,87,99.7
+Litter Basket Request,STATEN ISLAND,74,99.7
+Commercial Disposal Complaint,BRONX,73,99.7
+Litter Basket Complaint,STATEN ISLAND,68,99.8
+Vendor Enforcement,STATEN ISLAND,65,99.8
+Litter Basket Complaint,BRONX,63,99.8
+Dumpster Complaint,STATEN ISLAND,54,99.9
+Highway Condition,BRONX,38,99.9
+Highway Condition,BROOKLYN,33,99.9
+Abandoned Bike,BRONX,19,99.9
+Commercial Disposal Complaint,STATEN ISLAND,18,99.9
+Incorrect Data,QUEENS,15,99.9
+Highway Condition,MANHATTAN,10,99.9
+Graffiti,(unspecified),10,99.9
+Street Sweeping Complaint,STATEN ISLAND,10,99.9
+Incorrect Data,BROOKLYN,10,100.0
+Illegal Dumping,(unspecified),9,100.0
+Vendor Enforcement,(unspecified),7,100.0
+Sanitation Worker or Vehicle Complaint,(unspecified),7,100.0
+Recycling Basket Complaint,MANHATTAN,7,100.0
+Incorrect Data,BRONX,6,100.0
+Institution Disposal Complaint,BROOKLYN,6,100.0
+Recycling Basket Complaint,BROOKLYN,5,100.0
+Dirty Condition,(unspecified),5,100.0
+Institution Disposal Complaint,MANHATTAN,5,100.0
+Snow or Ice,(unspecified),4,100.0
+Incorrect Data,STATEN ISLAND,4,100.0
+Abandoned Bike,STATEN ISLAND,4,100.0
+Dead Animal,(unspecified),3,100.0
+Recycling Basket Complaint,QUEENS,3,100.0
+Residential Disposal Complaint,(unspecified),3,100.0
+Street Sweeping Complaint,(unspecified),2,100.0
+Institution Disposal Complaint,QUEENS,2,100.0
+Incorrect Data,MANHATTAN,1,100.0
+Recycling Basket Complaint,STATEN ISLAND,1,100.0
+Institution Disposal Complaint,BRONX,1,100.0
+Litter Basket Complaint,(unspecified),1,100.0
+Litter Basket Request,(unspecified),1,100.0
+Obstruction,(unspecified),1,100.0
+Oil or Gas Spill,BRONX,1,100.0
+DSNY Internal,QUEENS,1,100.0
+Oil or Gas Spill,BROOKLYN,1,100.0

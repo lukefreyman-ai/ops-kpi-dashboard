@@ -1,0 +1,27 @@
+complaint_type,requests,target_hours,median_hours,p90_hours,sla_met_pct,met_72h_pct,breached,repeat_pct,open_now
+Dirty Condition,70671,23.0,31.7,117.9,33.2,75.2,47026,26.7,1710
+Snow or Ice,63935,53.7,52.6,181.8,50.5,59.0,31629,21.0,112
+Illegal Dumping,38686,69.1,53.6,161.6,57.0,59.8,16398,15.6,627
+Missed Collection,35606,55.7,48.9,120.7,63.2,70.1,13069,11.9,49
+Derelict Vehicles,35556,20.8,21.4,71.6,48.5,90.0,18316,18.5,42
+Vendor Enforcement,23823,0.3,0.3,0.5,44.3,100.0,13280,66.3,0
+Obstruction,22241,29.3,35.1,128.5,44.7,73.9,12246,24.3,581
+Graffiti,16128,352.0,249.0,949.8,53.0,23.6,7104,9.4,1081
+Residential Disposal Complaint,13591,25.5,39.4,167.9,35.0,70.6,8793,20.0,190
+Dead Animal,11154,49.3,43.7,102.0,59.1,76.6,4529,3.3,76
+Street Sweeping Complaint,8774,76.4,54.6,172.2,60.7,55.6,3393,16.7,133
+Illegal Posting,5558,56.3,66.9,169.2,46.1,54.2,2981,16.9,43
+Litter Basket Request,4073,73.6,57.9,163.0,59.7,57.8,1634,12.0,20
+Sanitation Worker or Vehicle Complaint,3362,97.2,84.0,235.1,55.9,41.6,1465,3.5,50
+Dumpster Complaint,2205,60.2,49.6,138.1,58.9,66.6,895,19.2,16
+Abandoned Bike,2164,72.2,59.6,178.5,58.5,58.3,890,12.0,22
+Lot Condition,1678,116.8,49.1,284.8,3.9,3.5,1607,0.5,1589
+Litter Basket Complaint,1618,52.0,47.5,140.9,55.6,69.2,716,12.6,15
+Commercial Disposal Complaint,1541,0.4,0.5,78.6,42.3,88.7,889,18.5,4
+Highway Condition,833,404.5,327.7,1533.6,52.7,16.2,373,0.0,38
+Recycling Basket Complaint,98,120.0,52.5,129.3,81.6,58.2,16,0.0,3
+Institution Disposal Complaint,40,120.0,76.6,504.8,65.0,47.5,14,0.0,0
+Incorrect Data,36,120.0,,,0.0,0.0,36,0.0,36
+Transfer Station Complaint,11,120.0,56.7,98.8,100.0,72.7,0,0.0,0
+Oil or Gas Spill,7,120.0,27.8,167.2,71.4,71.4,2,0.0,0
+DSNY Internal,3,120.0,39.5,333.8,66.7,66.7,1,0.0,0

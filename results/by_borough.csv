@@ -1,0 +1,7 @@
+borough,requests,sla_met_pct,median_hours,repeat_pct,open_now
+BROOKLYN,119331,43.0,50.2,17.9,1940
+QUEENS,98735,51.2,35.8,20.2,1738
+MANHATTAN,59854,49.5,26.0,32.3,851
+BRONX,49327,47.7,36.0,21.2,1184
+STATEN ISLAND,35895,55.2,33.2,22.7,703
+(unspecified),250,37.6,24.0,3.6,21

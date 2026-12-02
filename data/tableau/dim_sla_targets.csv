@@ -1,0 +1,27 @@
+complaint_type,baseline_closed,target_hours,baseline_volume,target_source,target_days
+Abandoned Bike,2166,72.2,2167,baseline median,3.01
+Commercial Disposal Complaint,1799,0.4,1800,baseline median,0.02
+Dead Animal,10677,49.3,10694,baseline median,2.05
+Derelict Vehicles,43781,20.8,43851,baseline median,0.87
+Dirty Condition,59704,23.0,60762,baseline median,0.96
+Dumpster Complaint,1894,60.2,1896,baseline median,2.51
+Graffiti,19276,352.0,19492,baseline median,14.67
+Highway Condition,854,404.5,857,baseline median,16.85
+Illegal Dumping,39061,69.1,39363,baseline median,2.88
+Illegal Posting,5388,56.3,5388,baseline median,2.35
+Incorrect Data,32,120.0,46,fallback,5.0
+Institution Disposal Complaint,53,120.0,53,fallback,5.0
+Litter Basket Complaint,1320,52.0,1322,baseline median,2.17
+Litter Basket Request,4026,73.6,4026,baseline median,3.07
+Lot Condition,513,116.8,1549,baseline median,4.87
+Missed Collection,43354,55.7,43354,baseline median,2.32
+Obstruction,19542,29.3,19899,baseline median,1.22
+Oil or Gas Spill,7,120.0,7,fallback,5.0
+Recycling Basket Complaint,122,120.0,122,fallback,5.0
+Residential Disposal Complaint,16515,25.5,16527,baseline median,1.06
+Sanitation Worker or Vehicle Complaint,3090,97.2,3100,baseline median,4.05
+Snow or Ice,8814,53.7,8814,baseline median,2.24
+Street Sweeping Complaint,7347,76.4,7354,baseline median,3.18
+Transfer Station Complaint,7,120.0,7,fallback,5.0
+Unspecified,41,120.0,41,fallback,5.0
+Vendor Enforcement,29264,0.3,29264,baseline median,0.01

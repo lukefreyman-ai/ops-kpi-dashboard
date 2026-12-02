@@ -1,0 +1,75 @@
+{
+  "source": "NYC Open Data 311 Service Requests (erm2-nwe9), agency DSNY",
+  "measurement_window": [
+    "2025-12-01",
+    "2026-12-01"
+  ],
+  "baseline_window": [
+    "2024-12-01",
+    "2025-12-01"
+  ],
+  "as_of": "2026-12-01",
+  "requests": 363392,
+  "closed": 356955,
+  "still_open": 6437,
+  "sla_met": 174933,
+  "sla_met_pct": 48.1,
+  "met_72h_pct": 68.9,
+  "sla_breached": 187302,
+  "sla_breached_pct": 51.5,
+  "sla_pending_pct": 0.3,
+  "median_hours_to_close": 40.5,
+  "p90_hours_to_close": 155.2,
+  "repeat_rate_pct": 22.8,
+  "repeat_requests": 79167,
+  "complaint_types": 26,
+  "types_with_measured_target": 20,
+  "worst_type": {
+    "complaint_type": "Dirty Condition",
+    "requests": 70671,
+    "sla_met_pct": 33.2,
+    "target_hours": 23.0,
+    "median_hours": 31.7
+  },
+  "best_type": {
+    "complaint_type": "Missed Collection",
+    "requests": 35606,
+    "sla_met_pct": 63.2
+  },
+  "top3_breach_pairs": [
+    {
+      "complaint_type": "Dirty Condition",
+      "borough": "BROOKLYN",
+      "breaches": 17043
+    },
+    {
+      "complaint_type": "Snow or Ice",
+      "borough": "BROOKLYN",
+      "breaches": 12473
+    },
+    {
+      "complaint_type": "Dirty Condition",
+      "borough": "QUEENS",
+      "breaches": 11015
+    }
+  ],
+  "pairs_for_half_of_breaches": 11,
+  "breach_pairs_total": 129,
+  "open_at_as_of": 6437,
+  "open_over_180_days": 1688,
+  "backlog_min": 5107,
+  "backlog_max": 23024,
+  "backlog_peak_date": "2026-01-30",
+  "backlog_start": 5107,
+  "backlog_end": 9569,
+  "worst_month_sla": {
+    "month": "2026-01",
+    "sla_met_pct": 31.3
+  },
+  "best_month_sla": {
+    "month": "2026-02",
+    "sla_met_pct": 61.8
+  },
+  "rowlevel_extract_rows": 363392,
+  "cube_rows": 48168
+}

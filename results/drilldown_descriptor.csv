@@ -1,0 +1,60 @@
+complaint_type,descriptor,requests,sla_met_pct,breached,median_hours,repeat_pct
+Dirty Condition,Trash,62918,34.3,41161,30.9,28.0
+Snow or Ice,Sidewalk,34099,30.1,23850,90.3,17.4
+Derelict Vehicles,Derelict Vehicles,35556,48.5,18316,21.4,18.5
+Illegal Dumping,Removal Request,34496,57.1,14592,53.6,15.5
+Vendor Enforcement,Food Vendor,14634,44.9,8058,0.3,66.1
+Graffiti,Graffiti,16128,53.0,7104,249.0,9.4
+Snow or Ice,Roadway,12397,47.4,6519,57.6,20.4
+Vendor Enforcement,Non-Food Vendor,9189,43.2,5222,0.3,66.8
+Missed Collection,Trash,10865,62.1,4114,49.7,12.1
+Obstruction,Cone,9412,61.7,3583,23.5,27.5
+Obstruction,Weeds or Grass,4620,28.6,3299,49.9,17.8
+Obstruction,Trash or Recycling,4862,34.2,3188,47.2,20.2
+Dirty Condition,Dog Waste,3766,24.6,2835,38.6,19.1
+Missed Collection,Compost,7653,63.5,2791,49.3,13.6
+Residential Disposal Complaint,Trash or Recycling Not Secure,3758,28.5,2677,46.0,16.5
+Illegal Posting,Poster or Sign,4417,46.0,2366,66.6,15.2
+Street Sweeping Complaint,Inadequate Sweeping,5749,59.8,2285,54.7,18.2
+Illegal Dumping,Chronic Dumping,4190,56.3,1806,53.9,16.6
+Dead Animal,Cat,4242,60.4,1667,43.3,2.6
+Missed Collection,Bulky Trash,4502,65.3,1552,46.9,9.8
+Missed Collection,Recycling - Paper/Metal/Glass/Rigid Plastic,3859,61.1,1499,49.8,10.9
+Lot Condition,Trash,1468,3.9,1406,46.9,0.5
+Residential Disposal Complaint,Waste Not Separated,2251,40.1,1335,34.4,24.7
+Obstruction,Merchandise,2081,38.3,1276,45.9,32.5
+Dirty Condition,Dirt or Gravel,1498,19.5,1201,49.2,12.6
+Residential Disposal Complaint,Bin Not Used,2074,42.4,1186,30.0,24.7
+Snow or Ice,Pedestrian Feature,2117,44.0,1186,62.7,20.6
+Residential Disposal Complaint,Waste Left in Front of Other Residence,1653,28.5,1178,46.9,8.5
+Residential Disposal Complaint,Waste Set Out Too Early or Too Late,2019,42.3,1161,28.8,29.1
+Missed Collection,Recycling - Paper,3135,63.3,1148,48.7,12.2
+Street Sweeping Complaint,Street Not Swept,3025,62.6,1108,54.2,14.0
+Abandoned Bike,Chained to Public Property,2164,58.5,890,59.6,12.0
+Missed Collection,Bulky Recycling,2579,65.6,883,47.2,10.2
+Missed Collection,Recycling - Metal/Glass/Rigid Plastic,2484,64.5,882,48.5,12.8
+Litter Basket Request,New Basket,2021,58.7,832,62.2,7.6
+Dirty Condition,Broken Glass,1266,35.6,811,29.5,15.2
+Litter Basket Request,Replacement Basket,2052,60.6,802,54.8,16.3
+Residential Disposal Complaint,Storage Area Not Provided,960,28.1,686,45.6,18.6
+Sanitation Worker or Vehicle Complaint,Inappropriate Behavior,1366,51.0,664,95.4,2.3
+Dirty Condition,Syringes,791,16.9,654,50.1,15.3
+Obstruction,Sign,903,30.8,625,50.9,20.5
+Litter Basket Complaint,Overflowing,1379,55.3,613,47.7,13.6
+Dead Animal,Rat or Mouse,1390,56.2,606,45.4,4.2
+Dead Animal,Raccoon,1380,61.1,533,39.8,4.4
+Dumpster Complaint,Overflowing dumpster,1088,56.8,465,51.1,17.8
+Dead Animal,Bird,1031,59.5,414,44.4,4.1
+Commercial Disposal Complaint,Waste Disposal,1054,61.9,402,0.3,22.2
+Highway Condition,Litter,833,52.7,373,327.7,0.0
+Dead Animal,Other,866,56.6,372,44.6,2.4
+Sanitation Worker or Vehicle Complaint,Spilled Garbage,1003,63.0,365,75.6,3.1
+Dumpster Complaint,Blocking Sidewalk or Street,910,61.0,349,48.4,19.5
+Illegal Posting,Sticker or Decal,627,44.8,346,69.7,22.5
+Dead Animal,Squirrel,818,58.3,338,44.9,3.2
+Dead Animal,Opossum,804,60.8,314,43.3,4.6
+Residential Disposal Complaint,Mattress or Box Spring Uncovered,507,41.4,295,29.5,10.5
+Illegal Posting,Flyer or Handbill,514,47.7,269,66.6,24.7
+Dead Animal,Dog,540,55.6,240,44.3,1.5
+Missed Collection,Trash and Bulky Trash,529,62.2,200,48.8,12.1
+Snow or Ice,Snow Tracking,15165,100.0,0,0.3,29.6

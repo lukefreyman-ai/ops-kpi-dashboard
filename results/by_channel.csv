@@ -1,0 +1,5 @@
+channel,requests,sla_met_pct,median_hours,repeat_pct
+ONLINE,161425,48.3,37.4,26.9
+PHONE,128408,49.9,33.3,15.7
+MOBILE,56953,42.1,44.7,24.7
+UNKNOWN,16606,53.1,228.3,9.5
