@@ -1,0 +1,21 @@
+# Windows and definitions. Nothing here is a measured result; results are written
+# to results/ by src/build_kpis.py.
+
+baseline:    {start: "2024-12-01", end: "2025-12-01"}   # sets the SLA targets only
+measurement: {start: "2025-12-01", end: "2026-12-01"}   # the 12 months reported on
+as_of: "2026-12-01"     # a request still open at this date is aged against its target
+
+# NYC stopped populating the due_date field on 311 records, so there is no published
+# target to measure against. The target used here is the agency's own prior-year
+# median time to close for that complaint type: last year's typical performance
+# becomes this year's bar. min_baseline_volume keeps thin complaint types out.
+sla:
+  min_baseline_volume: 200
+  fallback_target_hours: 120    # used for a complaint type with too little history
+
+quality:
+  repeat_window_days: 30        # a new request of the same type at the same
+  location_decimals: 4          # coordinates (~11 m, so effectively one address)
+
+backlog:
+  aging_buckets_days: [7, 30, 90, 180]
