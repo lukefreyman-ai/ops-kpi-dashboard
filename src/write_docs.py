@@ -364,7 +364,7 @@ the dashboard layout and the publish steps. `docs/dashboard_preview.png` is the 
 six views rendered from the same result files, so the repository shows the dashboard
 even before it is published.
 
-## Questions to expect
+## Common questions
 
 **Why is attainment only {pct(m['sla_met_pct'])}? That looks terrible.**
 It is a relative measure. 50 percent is last year's pace by construction, so
