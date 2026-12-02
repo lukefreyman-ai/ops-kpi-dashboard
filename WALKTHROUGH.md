@@ -92,7 +92,7 @@ The backlog chart is the one that tells the story on its own. It starts at
 during the January snow, and settles at 9,569, which is higher
 than it started, nine months later.
 
-## Step 5: find the root cause, not just the number
+## Step 5: find the root cause behind the number
 
 A dashboard that says "attainment is 48.1%" is useless to the
 person who has to fix it. So every measure is cut by complaint type, then descriptor,
