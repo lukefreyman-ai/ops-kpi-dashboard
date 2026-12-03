@@ -127,7 +127,7 @@ def main() -> int:
 
     rep = repeat_flags(df, cfg)
     m = m.merge(rep[["unique_key", "repeat_30d"]], on="unique_key", how="left")
-    m["repeat_30d"] = m.repeat_30d.fillna(False)
+    m["repeat_30d"] = m.repeat_30d.fillna(False).astype(bool)
 
     # ---- headline
     total = len(m)
